@@ -1,0 +1,30 @@
+{
+  "name": "WinWave",
+  "description": "Base ekosistemi üzerinde çalışan tahmin oyunu. Anketlere katıl, tahminlerde bulun ve kazan!",
+  "icon": "https://winwave-6eyypnhz3-onur-dogans-projects.vercel.app/icon.png",
+  "splash": {
+    "image": "https://winwave-6eyypnhz3-onur-dogans-projects.vercel.app/splash.png",
+    "backgroundColor": "#0052FF"
+  },
+  "url": "https://winwave-6eyypnhz3-onur-dogans-projects.vercel.app",
+  "features": [
+    "polls",
+    "predictions",
+    "gaming",
+    "social"
+  ],
+  "tags": [
+    "gaming",
+    "predictions",
+    "polls",
+    "base",
+    "ethereum"
+  ],
+  "category": "gaming",
+  "developer": {
+    "name": "WinWave Team",
+    "url": "https://winwave-6eyypnhz3-onur-dogans-projects.vercel.app"
+  },
+  "version": "1.0.0",
+  "minBaseAppVersion": "1.0.0"
+} 
